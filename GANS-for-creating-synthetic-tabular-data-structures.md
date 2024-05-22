@@ -6,13 +6,13 @@ Diagram of a conditional tabular generative adversarial network:
 
 **Two examples were presented:**
 
--Simple bivariate (simulated: top pane below)
+-Simple bivariate (simulated: top pane below fit with RGAN package in R)
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/1ecd2936-2bf5-421c-a279-ce1b6b42104d)
 
 
 
 
--Multivariate (selective version of Framingham Study: bottom pane below)
+-Multivariate (selective version of Framingham Study: bottom pane below fit with CTGAN package in Python)
 
 
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/f164ea4a-190a-4804-8dcd-b690b31a3eaa)

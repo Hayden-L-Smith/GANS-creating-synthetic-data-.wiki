@@ -6,6 +6,8 @@ This page is associated with the "Use of generative adversarial networks to crea
 
 
 
+
+
 **Two examples were presented:**
 
 -Simple bivariate (simulated: top pane below fit with RGAN package in R)

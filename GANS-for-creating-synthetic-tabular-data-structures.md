@@ -32,3 +32,6 @@ _**Fit/Convergence:**_
 _**Machine Learning Efficacy:**_
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/37ecb4b8-9bd6-4e69-bc19-e5baef100836)
 
+
+JuPyteR NB for CTGAN possibly available upon request.
+

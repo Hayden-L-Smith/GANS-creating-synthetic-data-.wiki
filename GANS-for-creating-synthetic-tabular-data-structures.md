@@ -8,7 +8,7 @@ This page is associated with the "Use of generative adversarial networks to crea
 
 
 
-**Two examples were presented:**
+# **Two examples were presented:**
 
 -Simple bivariate (simulated: top pane below fit with RGAN package in R)
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/1ecd2936-2bf5-421c-a279-ce1b6b42104d)

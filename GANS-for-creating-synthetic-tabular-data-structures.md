@@ -3,6 +3,7 @@ This page is associated with the "use of generative adversarial networks to crea
 Diagram of a conditional tabular generative adversarial network:
 
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/94d83350-5a97-4e95-90b9-de1e4a1d5325)
+
 **Two examples were presented:**
 
 -Simple bivariate (simulated: top pane below)
@@ -19,6 +20,7 @@ Diagram of a conditional tabular generative adversarial network:
 Fit/Convergence:
 
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/9b429c40-783e-4dd9-9cbd-60079de6d80b)
+
 
 
 

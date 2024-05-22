@@ -19,6 +19,8 @@ This page is associated with the "Use of generative adversarial networks to crea
 
 
 
+
+
 **-Multivariate (selective version of Framingham Study: panel below fit with CTGAN package in Python)**
 
 

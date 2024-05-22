@@ -2,8 +2,6 @@ This page is associated with the "use of generative adversarial networks to crea
 
 Diagram of a conditional tabular generative adversarial network:
 
-![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/94d83350-5a97-4e95-90b9-de1e4a1d5325)
-
 **Two examples were presented:**
 
 -Simple bivariate (simulated: top pane below fit with RGAN package in R)

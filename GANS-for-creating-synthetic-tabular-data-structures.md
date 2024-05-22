@@ -119,7 +119,7 @@ td
 
 Machine   learning efficacy: Models fit using fake data with real and fake datasets   scored.                                                       Reporting F1-score or RMSE for cat. or cont. variables, respectively)
 --
-Model | Status | Sex | Smoking   Status | Age | Diastolic   BP | Systolic   BP
+Model                                                                    | Status | Sex | Smoking   Status | Age | Diastolic   BP | Systolic   BP
 Decision   Tree         (real)                                    (fake) | 0.580   0.613 | 0.578   0.633 | 0.300   0.355 | 0.034   0.040 | 0.032   0.043 | 0.018   0.025
 Regression              (real)                                    (fake) | 0.610   0.632 | 0.538   0.610 | 0.404   0.473 | 0.050   0.042 | 0.065   0.072 | 0.015   0.029
 Random   Forest      (real)                                    (fake) | 0.613   0.677 | 0.620   0.690 | 0.344   0.418 | 0.050   0.050 | 0.028   0.045 | 0.016   0.016

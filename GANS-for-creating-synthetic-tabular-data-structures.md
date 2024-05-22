@@ -20,9 +20,3 @@ Diagram of a conditional tabular generative adversarial network:
 Fit/Convergence:
 
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/9b429c40-783e-4dd9-9cbd-60079de6d80b)
-
-
-
-
-
-

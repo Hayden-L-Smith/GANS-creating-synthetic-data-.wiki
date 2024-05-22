@@ -31,4 +31,5 @@ _**Fit/Convergence:**_
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/9b429c40-783e-4dd9-9cbd-60079de6d80b)
 
 _**Machine Learning Efficacy:**_
+![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/37ecb4b8-9bd6-4e69-bc19-e5baef100836)
 

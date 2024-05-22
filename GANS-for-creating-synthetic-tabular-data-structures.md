@@ -1,11 +1,16 @@
 This page is associated with the "use of generative adversarial networks to create synthetic data" abstract submitted/accepted at Society of Epidemiologic Research 2024 Annual Conference.
 
-Diagram of a conditional tabular generative adversarial network:
+**Diagram of a conditional tabular generative adversarial network:**
+
+![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/6ceb4f87-fdf4-44d2-8670-798221f1eeb0)
+
+
 
 **Two examples were presented:**
 
 -Simple bivariate (simulated: top pane below fit with RGAN package in R)
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/1ecd2936-2bf5-421c-a279-ce1b6b42104d)
+
 
 
 

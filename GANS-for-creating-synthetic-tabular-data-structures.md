@@ -27,7 +27,6 @@ This page is associated with the "Use of generative adversarial networks to crea
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/f164ea4a-190a-4804-8dcd-b690b31a3eaa)
 
 _**Fit/Convergence:**_
-
 ![image](https://github.com/Hayden-L-Smith/GANS-creating-synthetic-data-/assets/32366642/9b429c40-783e-4dd9-9cbd-60079de6d80b)
 
 _**Machine Learning Efficacy:**_

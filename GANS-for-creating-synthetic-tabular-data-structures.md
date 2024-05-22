@@ -1,4 +1,4 @@
-This page is associated with the "use of generative adversarial networks to create synthetic data" abstract submitted/accepted at Society of Epidemiologic Research 2024 Annual Conference.
+This page is associated with the "Use of generative adversarial networks to create synthetic data" abstract submitted/accepted at Society of Epidemiologic Research 2024 Annual Conference.
 
 **Diagram of a conditional tabular generative adversarial network:**
 
